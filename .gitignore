@@ -1,0 +1,21 @@
+# Dynare build artifacts (regenerated automatically on first run)
++model_energy*/
+model_energy/
+model_energy_fixN/
+model_energy_density/
+model_energy_density_change_ss/
+driver.m
+dynamic_*.m
+static_*.m
+*_set_auxiliary_variables.m
+model_energy*.log
+*.jnl
+checksum
+
+# Large pre-computed Monte-Carlo results (~820 MB; see README Note 1 —
+# regenerable from the seeded scripts in 04_robustness_priors/experiments/)
+results_density_3kappas.mat
+results_density_xii_phiin_phitaxb.mat
+
+# Runtime state files (self-cleaning)
+outputs/logs/*.mat

@@ -1,0 +1,26 @@
+
+-- Start 1/3: x0 = [1.0000 0.8000] --
+xopt     = [3.735541 0.002245]
+welfare  = -51.605125
+eb15/eb0 = 0.550000
+exitflag = 1, iters = 16, funcCount = 51
+elapsed  = 548.6 s
+
+-- Start 2/3: x0 = [6.0000 0.1000] --
+xopt     = [3.735541 0.002339]
+welfare  = -51.605125
+eb15/eb0 = 0.550000
+exitflag = 1, iters = 12, funcCount = 39
+elapsed  = 425.4 s
+
+-- Start 3/3: x0 = [2.0000 0.3000] --
+xopt     = [3.735541 0.002340]
+welfare  = -51.605125
+eb15/eb0 = 0.550000
+exitflag = 1, iters = 14, funcCount = 45
+elapsed  = 633.9 s
+
+=== Exp2_Subsidy summary ===
+x0=[1.0000 0.8000] -> xopt=[3.735541 0.002245]  welfare=-51.605125  eb15/eb0=0.550000  exflag=1  iters=16  548.6s
+x0=[6.0000 0.1000] -> xopt=[3.735541 0.002339]  welfare=-51.605125  eb15/eb0=0.550000  exflag=1  iters=12  425.4s
+x0=[2.0000 0.3000] -> xopt=[3.735541 0.002340]  welfare=-51.605125  eb15/eb0=0.550000  exflag=1  iters=14  633.9s
